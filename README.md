@@ -217,8 +217,7 @@ clang++ -std=c++17 two_sum.cpp -o two_sum && ./two_sum
 
 ### For Reference
 
-- Use `Algorithm_library.txt` for quick lookup
-- Check `daily.txt` for daily problem tracking
+- Use `Algorithm_library.md` for quick lookup
 
 ### For Practice
 
