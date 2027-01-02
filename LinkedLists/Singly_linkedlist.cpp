@@ -16,7 +16,7 @@ class Node{
 public :
     int data;
     Node* next;
-    // This is a pointer and meaning of this is "next is a pointer that can store address of a Node.
+    // This is a pointer and this means is "next is a pointer that can store address of a Node.
     // indirectly Node is like data type."
 
     Node(int value){    // constructor
@@ -50,7 +50,7 @@ public:
     void push_back(int val){
         Node* newNode = new Node(val);    
         // there are two ways to create objs for a class they are: 
-        // 1.creating in stack memory like "List.ll"
+        // 1.creating in stack memory like "List.ll".
         // 2.creating in heap memory like "Node* newnode = new Node(val)" for this we have to use the "new" keyword
         // this new kw will allocate and assigns the value to the variable and calls the constructor.
         if(head == NULL){

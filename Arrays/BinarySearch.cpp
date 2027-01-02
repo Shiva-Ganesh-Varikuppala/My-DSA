@@ -17,9 +17,11 @@ int main() {
     if (nums[mid] == target) {
       found = true;
       break;
-    } else if (nums[mid] < target) {
+    }
+    else if (nums[mid] < target) {
       l = mid + 1;
-    } else {
+    }
+    else {
       r = mid - 1;
     } 
   }

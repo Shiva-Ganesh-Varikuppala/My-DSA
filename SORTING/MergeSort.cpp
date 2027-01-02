@@ -2,6 +2,8 @@
 #include<vector>
 using namespace std;
 
+// merge sort uses divide and conquer technique
+
 void merge(vector<int> &arr, int st, int mid, int end){
     vector<int> temp;
     int i = st, j = mid + 1;

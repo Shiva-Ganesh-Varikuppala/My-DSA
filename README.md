@@ -14,6 +14,7 @@ A comprehensive collection of **Data Structures** and **Algorithms** implementat
 - **Queues/** - Queue types (simple, circular, double-ended)
 - **Trees/** - Binary trees, BSTs, tree traversals
 - **Graphs/** - Graph representations (adjacency matrix/list), algorithms
+- **Hashing/** - Hash map and hash set problems
 
 ### Algorithm Categories
 
@@ -23,7 +24,7 @@ A comprehensive collection of **Data Structures** and **Algorithms** implementat
 - **DP_Algos/** - Dynamic programming (knapsack, LCS, edit distance, etc.)
 - **GreedyAlgos/** - Activity selection, Dijkstra's, Prim's, Kruskal's, Huffman coding
 - **Recursion/** - Recursive problem solving techniques
-- **String Algos/** - String manipulation and pattern matching
+- **StringAlgos/** - Tries and pattern matching
 
 ### Pattern-Based Learning
 
@@ -173,6 +174,34 @@ Learn algorithms organized by technique:
 - Binary Search Variants
 - Prefix/Suffix Techniques
 - Monotonic Stack/Queue
+
+---
+
+## 🧩 Interview Topics Index
+
+Each program below has a `main()` with `assert` checks.
+
+| Folder | Programs | Notes |
+| ------ | -------- | ----- |
+| `Hashing/` | two_sum, group_anagrams, subarray_sum_k, longest_consecutive | hashingNotes.md |
+| `Trees/` | inorder_postorder, level_order, height_diameter, lowest_common_ancestor, binary_search_tree | treeNotes.md |
+| `HeapAlgos/` | min_heap, kth_largest, merge_k_sorted, running_median | heapNotes.md |
+| `Patterns/ARRAYS/SlidingWindow/` | longest_unique_substring, min_size_subarray | slidingWindowNotes.md |
+| `Patterns/BinarySearch/` | koko_bananas, ship_within_days | binarySearchNotes.md |
+| `Patterns/MonotonicStack/` | next_greater_element, largest_rectangle_histogram | monotonicStackNotes.md |
+| `Patterns/MergeIntervals/` | merge_intervals, insert_interval | mergeIntervalsNotes.md |
+| `Graphs/` | cycle_undirected, cycle_directed, topological_sort, union_find, bipartite, bellman_ford, floyd_warshall | graphAlgorithmsNotes.md |
+| `DP_Algos/` | house_robber, unique_paths, subset_sum, matrix_chain | dpNotes.md |
+| `StringAlgos/` | trie, kmp, rabin_karp | stringNotes.md |
+| `BitManipulationAlgos/` | bit_basics, single_number, subsets_bitmask | bitNotes.md |
+| `MathematicalAlgos/` | gcd_lcm, sieve, fast_power | mathNotes.md |
+| `Sorting/` | heapSort, countingSort, radixSort | advancedSortingNotes.md |
+| `RangeQueryAlgos/` | fenwick_tree, segment_tree | rangeQueryNotes.md |
+
+```bash
+cd Hashing
+clang++ -std=c++17 two_sum.cpp -o two_sum && ./two_sum
+```
 
 ---
 
@@ -372,7 +401,7 @@ grep -r "algorithm_name" .
 - **Repository**: My-DSA
 - **Owner**: shiva676466
 - **Language**: C++ (primary), Python (secondary)
-- **Last Updated**: May 2026
+- **Last Updated**: January 2027
 
 ---
 

@@ -1,5 +1,3 @@
-
-
 # Stack Data Structure Notes
 
 ## What is a Stack?
